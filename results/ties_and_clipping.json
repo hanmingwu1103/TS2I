@@ -1,0 +1,814 @@
+{
+ "benchmark": {
+  "InsectEPGRegularTrain": {
+   "n_train": 62,
+   "n_test": 249,
+   "T": 601,
+   "ties": {
+    "test_levels_clipped": 0.013119143239625167,
+    "0.1": {
+     "window_length": 60,
+     "mean_distinct_ratio": 0.32708668274383706,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 0.7935088424437299
+    },
+    "0.3": {
+     "window_length": 180,
+     "mean_distinct_ratio": 0.26424671757770635,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 0.9778938906752411
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "LargeKitchenAppliances": {
+   "n_train": 375,
+   "n_test": 375,
+   "T": 720,
+   "ties": {
+    "test_levels_clipped": 0.0,
+    "0.1": {
+     "window_length": 72,
+     "mean_distinct_ratio": 0.05273321759259259,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 0.99925
+    },
+    "0.3": {
+     "window_length": 216,
+     "mean_distinct_ratio": 0.03976832561728395,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "MixedShapesSmallTrain": {
+   "n_train": 100,
+   "n_test": 2425,
+   "T": 1024,
+   "ties": {
+    "test_levels_clipped": 0.00019147242293234977,
+    "0.1": {
+     "window_length": 102,
+     "mean_distinct_ratio": 0.9996615948359541,
+     "share_any_tie": 0.014158415841584159,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 307,
+     "mean_distinct_ratio": 0.9996616892959654,
+     "share_any_tie": 0.03476485148514852,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Beef": {
+   "n_train": 30,
+   "n_test": 30,
+   "T": 470,
+   "ties": {
+    "test_levels_clipped": 0.0006396588486140725,
+    "0.1": {
+     "window_length": 47,
+     "mean_distinct_ratio": 0.9975731382978724,
+     "share_any_tie": 0.08854166666666667,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 141,
+     "mean_distinct_ratio": 0.9967567966903074,
+     "share_any_tie": 0.315625,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "NonInvasiveFetalECGThorax2": {
+   "n_train": 1800,
+   "n_test": 1965,
+   "T": 750,
+   "ties": {
+    "test_levels_clipped": 1.1550600121621025e-05,
+    "0.1": {
+     "window_length": 75,
+     "mean_distinct_ratio": 0.9829803010181496,
+     "share_any_tie": 0.5031955511288181,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 225,
+     "mean_distinct_ratio": 0.9811474103585658,
+     "share_any_tie": 0.8205262284196547,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "EOGVerticalSignal": {
+   "n_train": 362,
+   "n_test": 362,
+   "T": 1250,
+   "ties": {
+    "test_levels_clipped": 0.0,
+    "0.1": {
+     "window_length": 125,
+     "mean_distinct_ratio": 0.9797171961325968,
+     "share_any_tie": 0.3972289364640884,
+     "share_ratio_below_half": 0.0026329419889502765
+    },
+    "0.3": {
+     "window_length": 375,
+     "mean_distinct_ratio": 0.9715013812154696,
+     "share_any_tie": 0.7256129143646409,
+     "share_ratio_below_half": 0.0024602900552486186
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "UWaveGestureLibraryZ": {
+   "n_train": 896,
+   "n_test": 3582,
+   "T": 315,
+   "ties": {
+    "test_levels_clipped": 3.645260982904615e-05,
+    "0.1": {
+     "window_length": 31,
+     "mean_distinct_ratio": 0.7676073617974614,
+     "share_any_tie": 0.7285060294774452,
+     "share_ratio_below_half": 0.17037460920053596
+    },
+    "0.3": {
+     "window_length": 94,
+     "mean_distinct_ratio": 0.7993538742599755,
+     "share_any_tie": 0.9454067105850826,
+     "share_ratio_below_half": 0.09214493077266638
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 0.9988839285714286
+   }
+  },
+  "CricketZ": {
+   "n_train": 390,
+   "n_test": 390,
+   "T": 300,
+   "ties": {
+    "test_levels_clipped": 3.430237543949918e-05,
+    "0.1": {
+     "window_length": 30,
+     "mean_distinct_ratio": 0.9999959935897437,
+     "share_any_tie": 0.0001201923076923077,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 90,
+     "mean_distinct_ratio": 0.9999937678062677,
+     "share_any_tie": 0.0005608974358974359,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "MedicalImages": {
+   "n_train": 381,
+   "n_test": 760,
+   "T": 99,
+   "ties": {
+    "test_levels_clipped": 0.00032223415682062297,
+    "0.1": {
+     "window_length": 10,
+     "mean_distinct_ratio": 0.9998384092900966,
+     "share_any_tie": 0.0010681419807186678,
+     "share_ratio_below_half": 2.738825591586328e-05
+    },
+    "0.3": {
+     "window_length": 29,
+     "mean_distinct_ratio": 0.9997478391610505,
+     "share_any_tie": 0.005176380368098159,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Adiac": {
+   "n_train": 390,
+   "n_test": 391,
+   "T": 176,
+   "ties": {
+    "test_levels_clipped": 0.00014614541468761417,
+    "0.1": {
+     "window_length": 18,
+     "mean_distinct_ratio": 0.9998732927870253,
+     "share_any_tie": 0.00140044814340589,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 52,
+     "mean_distinct_ratio": 0.9998437961686202,
+     "share_any_tie": 0.004121318822023047,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "FacesUCR": {
+   "n_train": 200,
+   "n_test": 2050,
+   "T": 131,
+   "ties": {
+    "test_levels_clipped": 6.378986866791745e-05,
+    "0.1": {
+     "window_length": 13,
+     "mean_distinct_ratio": 0.9941431623931624,
+     "share_any_tie": 0.04468055555555556,
+     "share_ratio_below_half": 0.001
+    },
+    "0.3": {
+     "window_length": 39,
+     "mean_distinct_ratio": 0.9934433760683761,
+     "share_any_tie": 0.11822222222222223,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "ACSF1": {
+   "n_train": 100,
+   "n_test": 100,
+   "T": 1460,
+   "ties": {
+    "test_levels_clipped": 6.854009595613434e-06,
+    "0.1": {
+     "window_length": 146,
+     "mean_distinct_ratio": 0.42709118150684927,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 0.7059375
+    },
+    "0.3": {
+     "window_length": 438,
+     "mean_distinct_ratio": 0.3736857876712329,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 0.8065625
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "ScreenType": {
+   "n_train": 375,
+   "n_test": 375,
+   "T": 720,
+   "ties": {
+    "test_levels_clipped": 2.2253129346314325e-05,
+    "0.1": {
+     "window_length": 72,
+     "mean_distinct_ratio": 0.039251736111111116,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    },
+    "0.3": {
+     "window_length": 216,
+     "mean_distinct_ratio": 0.021355709876543207,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 0.9973333333333333
+   }
+  },
+  "FreezerRegularTrain": {
+   "n_train": 150,
+   "n_test": 2850,
+   "T": 301,
+   "ties": {
+    "test_levels_clipped": 3.742690058479532e-05,
+    "0.1": {
+     "window_length": 30,
+     "mean_distinct_ratio": 0.9989673611111112,
+     "share_any_tie": 0.029125,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 90,
+     "mean_distinct_ratio": 0.998827662037037,
+     "share_any_tie": 0.09105208333333334,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "ChlorineConcentration": {
+   "n_train": 467,
+   "n_test": 3840,
+   "T": 166,
+   "ties": {
+    "test_levels_clipped": 0.00017203282828282828,
+    "0.1": {
+     "window_length": 16,
+     "mean_distinct_ratio": 0.997953458758997,
+     "share_any_tie": 0.013756675179939634,
+     "share_ratio_below_half": 0.00020315765033666124
+    },
+    "0.3": {
+     "window_length": 50,
+     "mean_distinct_ratio": 0.996726985140469,
+     "share_any_tie": 0.02641775017413513,
+     "share_ratio_below_half": 7.255630369166473e-05
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "PowerCons": {
+   "n_train": 180,
+   "n_test": 180,
+   "T": 144,
+   "ties": {
+    "test_levels_clipped": 0.0008547008547008547,
+    "0.1": {
+     "window_length": 14,
+     "mean_distinct_ratio": 0.7666666666666667,
+     "share_any_tie": 0.8630208333333333,
+     "share_ratio_below_half": 0.05546875
+    },
+    "0.3": {
+     "window_length": 43,
+     "mean_distinct_ratio": 0.6610404554263566,
+     "share_any_tie": 0.9985243055555556,
+     "share_ratio_below_half": 0.19670138888888888
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Meat": {
+   "n_train": 60,
+   "n_test": 60,
+   "T": 448,
+   "ties": {
+    "test_levels_clipped": 7.457121551081282e-05,
+    "0.1": {
+     "window_length": 45,
+     "mean_distinct_ratio": 0.9996759259259259,
+     "share_any_tie": 0.014583333333333334,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 134,
+     "mean_distinct_ratio": 0.9994655628109453,
+     "share_any_tie": 0.06484375,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "SyntheticControl": {
+   "n_train": 300,
+   "n_test": 300,
+   "T": 60,
+   "ties": {
+    "test_levels_clipped": 0.0004519774011299435,
+    "0.1": {
+     "window_length": 6,
+     "mean_distinct_ratio": 0.9999652777777779,
+     "share_any_tie": 0.00020833333333333335,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 18,
+     "mean_distinct_ratio": 0.9998466435185185,
+     "share_any_tie": 0.0027604166666666667,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "RefrigerationDevices": {
+   "n_train": 375,
+   "n_test": 375,
+   "T": 720,
+   "ties": {
+    "test_levels_clipped": 0.00019286045433472416,
+    "0.1": {
+     "window_length": 72,
+     "mean_distinct_ratio": 0.10610011574074074,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    },
+    "0.3": {
+     "window_length": 216,
+     "mean_distinct_ratio": 0.05323630401234568,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Haptics": {
+   "n_train": 155,
+   "n_test": 308,
+   "T": 1092,
+   "ties": {
+    "test_levels_clipped": 2.9759424809837275e-05,
+    "0.1": {
+     "window_length": 109,
+     "mean_distinct_ratio": 0.9999046406562704,
+     "share_any_tie": 0.010124190064794817,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 327,
+     "mean_distinct_ratio": 0.9998666620431833,
+     "share_any_tie": 0.04103671706263499,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "ShapesAll": {
+   "n_train": 600,
+   "n_test": 600,
+   "T": 512,
+   "ties": {
+    "test_levels_clipped": 2.609262883235486e-05,
+    "0.1": {
+     "window_length": 51,
+     "mean_distinct_ratio": 0.9650837418300654,
+     "share_any_tie": 0.388125,
+     "share_ratio_below_half": 0.005859375
+    },
+    "0.3": {
+     "window_length": 153,
+     "mean_distinct_ratio": 0.94827920751634,
+     "share_any_tie": 0.8525260416666667,
+     "share_ratio_below_half": 0.008463541666666666
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Trace": {
+   "n_train": 100,
+   "n_test": 100,
+   "T": 275,
+   "ties": {
+    "test_levels_clipped": 0.0026642335766423357,
+    "0.1": {
+     "window_length": 27,
+     "mean_distinct_ratio": 0.9991724537037037,
+     "share_any_tie": 0.0034375,
+     "share_ratio_below_half": 0.00078125
+    },
+    "0.3": {
+     "window_length": 82,
+     "mean_distinct_ratio": 0.9996055640243904,
+     "share_any_tie": 0.00796875,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "SemgHandMovementCh2": {
+   "n_train": 450,
+   "n_test": 450,
+   "T": 1500,
+   "ties": {
+    "test_levels_clipped": 0.0,
+    "0.1": {
+     "window_length": 150,
+     "mean_distinct_ratio": 0.9999979166666666,
+     "share_any_tie": 0.0003125,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 450,
+     "mean_distinct_ratio": 0.9999947530864196,
+     "share_any_tie": 0.0022916666666666667,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "SwedishLeaf": {
+   "n_train": 500,
+   "n_test": 625,
+   "T": 128,
+   "ties": {
+    "test_levels_clipped": 3.779527559055118e-05,
+    "0.1": {
+     "window_length": 13,
+     "mean_distinct_ratio": 0.9971410256410256,
+     "share_any_tie": 0.03347222222222222,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 38,
+     "mean_distinct_ratio": 0.9943121345029241,
+     "share_any_tie": 0.16822222222222222,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "OSULeaf": {
+   "n_train": 200,
+   "n_test": 242,
+   "T": 427,
+   "ties": {
+    "test_levels_clipped": 5.820044232336166e-05,
+    "0.1": {
+     "window_length": 43,
+     "mean_distinct_ratio": 0.9998997027254551,
+     "share_any_tie": 0.0033229638009049773,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 128,
+     "mean_distinct_ratio": 0.9998613590568439,
+     "share_any_tie": 0.01307975113122172,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Car": {
+   "n_train": 60,
+   "n_test": 60,
+   "T": 577,
+   "ties": {
+    "test_levels_clipped": 0.0006655092592592592,
+    "0.1": {
+     "window_length": 58,
+     "mean_distinct_ratio": 0.9984195402298851,
+     "share_any_tie": 0.059895833333333336,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 173,
+     "mean_distinct_ratio": 0.998127408477842,
+     "share_any_tie": 0.121875,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Fish": {
+   "n_train": 175,
+   "n_test": 175,
+   "T": 463,
+   "ties": {
+    "test_levels_clipped": 8.658008658008658e-05,
+    "0.1": {
+     "window_length": 46,
+     "mean_distinct_ratio": 0.9999922360248447,
+     "share_any_tie": 0.00017857142857142857,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 139,
+     "mean_distinct_ratio": 0.999997430626927,
+     "share_any_tie": 0.00017857142857142857,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "Plane": {
+   "n_train": 105,
+   "n_test": 105,
+   "T": 144,
+   "ties": {
+    "test_levels_clipped": 0.0001332001332001332,
+    "0.1": {
+     "window_length": 14,
+     "mean_distinct_ratio": 1.0,
+     "share_any_tie": 0.0,
+     "share_ratio_below_half": 0.0
+    },
+    "0.3": {
+     "window_length": 43,
+     "mean_distinct_ratio": 1.0,
+     "share_any_tie": 0.0,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "SmallKitchenAppliances": {
+   "n_train": 375,
+   "n_test": 375,
+   "T": 720,
+   "ties": {
+    "test_levels_clipped": 0.0,
+    "0.1": {
+     "window_length": 72,
+     "mean_distinct_ratio": 0.034821759259259254,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    },
+    "0.3": {
+     "window_length": 216,
+     "mean_distinct_ratio": 0.02433005401234568,
+     "share_any_tie": 1.0,
+     "share_ratio_below_half": 1.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  },
+  "ArrowHead": {
+   "n_train": 36,
+   "n_test": 175,
+   "T": 251,
+   "ties": {
+    "test_levels_clipped": 0.00045714285714285713,
+    "0.1": {
+     "window_length": 25,
+     "mean_distinct_ratio": 0.9776718009478674,
+     "share_any_tie": 0.2048281990521327,
+     "share_ratio_below_half": 0.0010367298578199053
+    },
+    "0.3": {
+     "window_length": 75,
+     "mean_distinct_ratio": 0.9748360979462876,
+     "share_any_tie": 0.5247334123222749,
+     "share_ratio_below_half": 0.0
+    }
+   },
+   "sign": {
+    "whole_training_set": true,
+    "fitting_subset_seed_101": true,
+    "fitting_subset_seed_202": true,
+    "fitting_subset_seed_303": true,
+    "series_with_both_signs": 1.0
+   }
+  }
+ }
+}
